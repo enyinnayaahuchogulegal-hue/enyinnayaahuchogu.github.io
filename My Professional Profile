@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Enyinnaya Ahuchogu | Remote Chat Moderator</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f5f7fa;
+    color:#333;
+    line-height:1.7;
+}
+header{
+    background:#1f4e79;
+    color:white;
+    padding:50px 20px;
+    text-align:center;
+}
+.container{
+    max-width:900px;
+    margin:auto;
+    padding:30px;
+}
+.card{
+    background:white;
+    padding:25px;
+    margin-bottom:25px;
+    border-radius:10px;
+    box-shadow:0 2px 8px rgba(0,0,0,.1);
+}
+h2{
+    color:#1f4e79;
+}
+ul{
+    padding-left:20px;
+}
+.button{
+    display:inline-block;
+    background:#1f4e79;
+    color:white;
+    padding:12px 25px;
+    text-decoration:none;
+    border-radius:6px;
+}
+footer{
+    background:#1f4e79;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>Enyinnaya Ahuchogu</h1>
+
+<h3>Remote Chat Moderator | Customer Support Specialist</h3>
+
+<p>Professional • Reliable • Responsive</p>
+
+</header>
+
+<div class="container">
+
+<div class="card">
+
+<h2>Professional Summary</h2>
+
+<p>
+
+I am a dedicated Remote Chat Moderator committed to delivering exceptional customer support through fast, professional, and friendly communication. I excel at assisting customers, resolving issues efficiently, maintaining professionalism under pressure, and representing brands with integrity.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>Core Skills</h2>
+
+<ul>
+
+<li>Live Chat Support</li>
+
+<li>Chat Moderation</li>
+
+<li>Customer Service</li>
+
+<li>Email Support</li>
+
+<li>Conflict Resolution</li>
+
+<li>Multitasking</li>
+
+<li>Professional Communication</li>
+
+<li>Problem Solving</li>
+
+<li>Attention to Detail</li>
+
+<li>Fast Typing</li>
+
+<li>Customer Satisfaction</li>
+
+<li>Content Moderation</li>
+
+</ul>
+
+</div>
+
+<div class="card">
+
+<h2>Why Hire Me?</h2>
+
+<p>
+
+✔ Fast response times
+
+<br>
+
+✔ Excellent written English
+
+<br>
+
+✔ Professional and courteous
+
+<br>
+
+✔ Flexible work schedule
+
+<br>
+
+✔ Quick learner
+
+<br>
+
+✔ Confidential and dependable
+
+<br>
+
+✔ Dedicated to exceeding performance expectations
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>Availability</h2>
+
+<p>
+
+Available for:
+
+<ul>
+
+<li>Full-Time</li>
+
+<li>Part-Time</li>
+
+<li>Night Shift</li>
+
+<li>Weekend Shift</li>
+
+<li>Remote Worldwide</li>
+
+</ul>
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>Contact</h2>
+
+<p>
+
+Email: YOUR EMAIL HERE
+
+<br><br>
+
+Location: Nigeria
+
+</p>
+
+</div>
+
+</div>
+
+<footer>
+
+© 2026 Enyinnaya Ahuchogu
+
+</footer>
+
+</body>
+
+</html>
